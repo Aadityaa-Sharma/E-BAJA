@@ -1,0 +1,1048 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Team BH Racing - Pioneering electric mobility through competitive engineering excellence. e-BAJA SAEINDIA 2025.">
+    <title>Team BH Racing | e-BAJA SAEINDIA 2025</title>
+
+    <!-- Preload critical assets -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Rajdhani:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/animations.css">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml"
+        href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚡</text></svg>">
+</head>
+
+<body>
+    <!-- Preloader -->
+    <div class="preloader" id="preloader">
+        <div class="preloader__content">
+            <div class="preloader__logo">
+                <svg class="preloader__icon" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2">
+                    <polygon points="32,4 4,60 32,44 60,60" />
+                    <line x1="32" y1="24" x2="32" y2="36" />
+                    <circle cx="32" cy="40" r="2" fill="currentColor" />
+                </svg>
+            </div>
+            <div class="preloader__bar">
+                <div class="preloader__progress"></div>
+            </div>
+            <span class="preloader__text">INITIALIZING SYSTEMS</span>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="nav" id="nav" role="navigation" aria-label="Main navigation">
+        <div class="nav__container">
+            <a href="#home" class="nav__logo" aria-label="Team BH Racing Home">
+                <svg class="nav__logo-icon" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2">
+                    <polygon points="32,4 4,60 32,44 60,60" />
+                </svg>
+                <span class="nav__logo-text">Team BH</span>
+            </a>
+
+            <ul class="nav__menu" role="menubar">
+                <li class="nav__item" role="none">
+                    <a href="#home" class="nav__link nav__link--active" role="menuitem">HOME</a>
+                </li>
+                <li class="nav__item" role="none">
+                    <a href="#about" class="nav__link" role="menuitem">ABOUT</a>
+                </li>
+                <li class="nav__item" role="none">
+                    <a href="#vehicle" class="nav__link" role="menuitem">VEHICLE</a>
+                </li>
+                <li class="nav__item" role="none">
+                    <a href="#team" class="nav__link" role="menuitem">TEAM</a>
+                </li>
+                <li class="nav__item" role="none">
+                    <a href="#achievements" class="nav__link" role="menuitem">ACHIEVEMENTS</a>
+                </li>
+                <li class="nav__item" role="none">
+                    <a href="#sponsors" class="nav__link" role="menuitem">SPONSORS</a>
+                </li>
+                <li class="nav__item" role="none">
+                    <a href="#contact" class="nav__link" role="menuitem">CONTACT</a>
+                </li>
+            </ul>
+
+            <div class="nav__cta">
+                <a href="#contact" class="btn btn--primary">
+                    <span class="btn__text">JOIN US</span>
+                    <span class="btn__icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M5 12h14M12 5l7 7-7 7" />
+                        </svg>
+                    </span>
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main id="main-content">
+
+        <!-- Section 1: Hero Video -->
+        <section class="hero" id="home" aria-label="Hero section">
+            <div class="hero__video-container">
+                <video class="hero__video" id="heroVideo" autoplay muted playsinline>
+                    <source src="assets/hero_video.mp4" type="video/mp4">
+                </video>
+                <div class="hero__overlay"></div>
+            </div>
+
+            <div class="hero__content">
+                <div class="hero__logo animate-fade-in" style="--delay: 0.8s">
+                    <svg class="hero__logo-icon" viewBox="0 0 64 64" fill="none" stroke="currentColor"
+                        stroke-width="1.5">
+                        <polygon points="32,4 4,60 32,44 60,60" />
+                        <line x1="32" y1="24" x2="32" y2="36" />
+                        <circle cx="32" cy="40" r="2" fill="currentColor" />
+                    </svg>
+                </div>
+
+                <h1 class="hero__title animate-fade-in" style="--delay: 1.5s">
+                    <span class="hero__title-main">Team BH</span>
+                    <span class="hero__title-accent">RACING</span>
+                    <span class="hero__title-underline"></span>
+                </h1>
+
+                <p class="hero__tagline animate-fade-in" style="--delay: 2s">
+                    ENGINEERING THE FUTURE OF ALL-TERRAIN ELECTRIC MOBILITY
+                </p>
+
+                <div class="hero__meta animate-fade-in" style="--delay: 2.3s">
+                    <span class="hero__meta-item">
+                        <span class="hero__meta-label">COMPETITION</span>
+                        <span class="hero__meta-value">BAJA SAEINDIA 2025</span>
+                    </span>
+                    <span class="hero__meta-divider"></span>
+                    <span class="hero__meta-item">
+                        <span class="hero__meta-label">CATEGORY</span>
+                        <span class="hero__meta-value">e-BAJA ELECTRIC</span>
+                    </span>
+                </div>
+            </div>
+
+            <div class="hero__scroll-indicator" id="scrollIndicator">
+                <div class="hero__scroll-line"></div>
+                <span class="hero__scroll-text">SCROLL</span>
+            </div>
+
+            <div class="hero__corner hero__corner--tl"></div>
+            <div class="hero__corner hero__corner--tr"></div>
+            <div class="hero__corner hero__corner--bl"></div>
+            <div class="hero__corner hero__corner--br"></div>
+        </section>
+
+        <!-- Section 2: Mission Statement -->
+        <section class="mission" id="about" aria-label="About us">
+            <div class="mission__container">
+                <div class="mission__vertical-text" aria-hidden="true">
+                    <span
+                        class="mission__vertical-word mission__vertical-word--outline reveal-element">INNOVATION</span>
+                </div>
+
+                <div class="mission__content">
+                    <div class="mission__header reveal-element">
+                        <span class="mission__label">
+                            <span class="mission__label-line"></span>
+                            ABOUT US
+                        </span>
+                        <span class="mission__number">01</span>
+                    </div>
+
+                    <div class="mission__text-block reveal-element" style="--delay: 0.2s">
+                        <p class="mission__statement">
+                            <strong class="mission__highlight">Team BH Racing</strong> — Where passion meets precision.
+                            We are a dedicated group of engineering students pushing the boundaries of electric
+                            all-terrain vehicle technology for the prestigious BAJA SAEINDIA competition.
+                        </p>
+                    </div>
+
+                    <div class="mission__stats reveal-element" style="--delay: 0.4s">
+                        <div class="mission__stat">
+                            <span class="mission__stat-number">25+</span>
+                            <span class="mission__stat-label">ENGINEERS</span>
+                        </div>
+                        <div class="mission__stat">
+                            <span class="mission__stat-number">48V</span>
+                            <span class="mission__stat-label">POWER SYSTEM</span>
+                        </div>
+                        <div class="mission__stat">
+                            <span class="mission__stat-number">3RD</span>
+                            <span class="mission__stat-label">GENERATION</span>
+                        </div>
+                    </div>
+
+                    <div class="mission__philosophy reveal-element" style="--delay: 0.6s">
+                        <h3 class="mission__philosophy-title">Our Vision</h3>
+                        <p class="mission__philosophy-text">
+                            To design, build, and race electric vehicles that redefine performance standards.
+                            Every weld, circuit, and line of code reflects our commitment to innovation,
+                            sustainability, and engineering excellence.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="mission__accent-shape" aria-hidden="true">
+                    <svg viewBox="0 0 200 200" fill="none" stroke="currentColor" stroke-width="0.5">
+                        <polygon points="100,10 190,100 100,190 10,100" />
+                        <polygon points="100,40 160,100 100,160 40,100" />
+                        <polygon points="100,70 130,100 100,130 70,100" />
+                    </svg>
+                </div>
+            </div>
+
+            <div class="mission__grid-bg" aria-hidden="true"></div>
+        </section>
+
+        <!-- Section 3: The Vehicle -->
+        <section class="vehicle" id="vehicle" aria-label="Vehicle specifications">
+            <div class="vehicle__container">
+                <div class="vehicle__image-section">
+                    <div class="vehicle__image-wrapper reveal-element">
+                        <img src="assets/vehicle-blueprint.jpg"
+                            alt="Team BH Racing e-BAJA vehicle - Electric all-terrain buggy with custom suspension system"
+                            class="vehicle__image" loading="lazy">
+                        <div class="vehicle__image-overlay">
+                            <span class="vehicle__image-label"></span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="vehicle__specs-section">
+                    <div class="vehicle__specs-header reveal-element">
+                        <span class="vehicle__label">
+                            <span class="vehicle__label-line"></span>
+                            TECHNICAL SPECIFICATIONS
+                        </span>
+                        <span class="vehicle__number">02</span>
+                    </div>
+
+                    <h2 class="vehicle__title reveal-element" style="--delay: 0.1s">
+                        MK-III<br><span class="vehicle__title-accent">THUNDER</span>
+                    </h2>
+
+                    <div class="vehicle__specs-grid">
+                        <div class="vehicle__spec reveal-element" style="--delay: 0.2s">
+                            <span class="vehicle__spec-index"></span>
+                            <div class="vehicle__spec-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <polygon points="13,2 3,14 12,14 11,22 21,10 12,10" />
+                                </svg>
+                            </div>
+                            <div class="vehicle__spec-content">
+                                <span class="vehicle__spec-label">MOTOR POWER</span>
+                                <span class="vehicle__spec-value">15 <span class="vehicle__spec-unit">kW</span></span>
+                            </div>
+                        </div>
+
+                        <div class="vehicle__spec reveal-element" style="--delay: 0.25s">
+                            <span class="vehicle__spec-index"></span>
+                            <div class="vehicle__spec-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <rect x="2" y="7" width="20" height="14" rx="2" />
+                                    <path d="M22 11v4" />
+                                    <path d="M6 11h4M8 9v4" />
+                                </svg>
+                            </div>
+                            <div class="vehicle__spec-content">
+                                <span class="vehicle__spec-label">BATTERY CAPACITY</span>
+                                <span class="vehicle__spec-value">160 <span class="vehicle__spec-unit">Ah</span></span>
+                            </div>
+                        </div>
+
+                        <div class="vehicle__spec reveal-element" style="--delay: 0.3s">
+                            <span class="vehicle__spec-index">03</span>
+                            <div class="vehicle__spec-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <circle cx="12" cy="12" r="10" />
+                                    <path d="M12 6v6l4 2" />
+                                </svg>
+                            </div>
+                            <div class="vehicle__spec-content">
+                                <span class="vehicle__spec-label">TOP SPEED</span>
+                                <span class="vehicle__spec-value">65 <span class="vehicle__spec-unit">km/h</span></span>
+                            </div>
+                        </div>
+
+                        <div class="vehicle__spec reveal-element" style="--delay: 0.35s">
+                            <span class="vehicle__spec-index">04</span>
+                            <div class="vehicle__spec-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M12 3v18M3 12h18" />
+                                    <rect x="6" y="6" width="12" height="12" />
+                                </svg>
+                            </div>
+                            <div class="vehicle__spec-content">
+                                <span class="vehicle__spec-label">TOTAL WEIGHT</span>
+                                <span class="vehicle__spec-value">280 <span class="vehicle__spec-unit">kg</span></span>
+                            </div>
+                        </div>
+
+                        <div class="vehicle__spec reveal-element" style="--delay: 0.4s">
+                            <span class="vehicle__spec-index">05</span>
+                            <div class="vehicle__spec-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <circle cx="12" cy="12" r="3" />
+                                    <path
+                                        d="M12 1v6M12 17v6M4.22 4.22l4.24 4.24M15.54 15.54l4.24 4.24M1 12h6M17 12h6M4.22 19.78l4.24-4.24M15.54 8.46l4.24-4.24" />
+                                </svg>
+                            </div>
+                            <div class="vehicle__spec-content">
+                                <span class="vehicle__spec-label">PEAK TORQUE</span>
+                                <span class="vehicle__spec-value">95 <span class="vehicle__spec-unit">Nm</span></span>
+                            </div>
+                        </div>
+
+                        <div class="vehicle__spec reveal-element" style="--delay: 0.45s">
+                            <span class="vehicle__spec-index">06</span>
+                            <div class="vehicle__spec-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M4 19h16M4 15l4-6 4 4 4-8 4 10" />
+                                </svg>
+                            </div>
+                            <div class="vehicle__spec-content">
+                                <span class="vehicle__spec-label">SUSPENSION</span>
+                                <span class="vehicle__spec-value-text">Double Wishbone</span>
+                            </div>
+                        </div>
+
+                        <div class="vehicle__spec reveal-element" style="--delay: 0.5s">
+                            <span class="vehicle__spec-index">07</span>
+                            <div class="vehicle__spec-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <circle cx="12" cy="12" r="10" />
+                                    <path d="M12 2a10 10 0 0 1 0 20" stroke-dasharray="4,4" />
+                                </svg>
+                            </div>
+                            <div class="vehicle__spec-content">
+                                <span class="vehicle__spec-label">GROUND CLEARANCE</span>
+                                <span class="vehicle__spec-value">320 <span class="vehicle__spec-unit">mm</span></span>
+                            </div>
+                        </div>
+
+                        <div class="vehicle__spec reveal-element" style="--delay: 0.55s">
+                            <span class="vehicle__spec-index">08</span>
+                            <div class="vehicle__spec-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <polygon points="12,2 22,8.5 22,15.5 12,22 2,15.5 2,8.5" />
+                                    <line x1="12" y1="22" x2="12" y2="8.5" />
+                                    <line x1="22" y1="8.5" x2="2" y2="15.5" />
+                                </svg>
+                            </div>
+                            <div class="vehicle__spec-content">
+                                <span class="vehicle__spec-label">BATTERY VOLTAGE</span>
+                                <span class="vehicle__spec-value">48 <span class="vehicle__spec-unit">V</span></span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <a href="#" class="vehicle__cta reveal-element" style="--delay: 0.6s">
+                        <span class="vehicle__cta-text">VIEW FULL SPECIFICATIONS</span>
+                        <span class="vehicle__cta-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M5 12h14M12 5l7 7-7 7" />
+                            </svg>
+                        </span>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 4: Team -->
+        <section class="team" id="team" aria-label="Our team">
+            <div class="team__container">
+                <div class="team__header">
+                    <div class="team__header-left reveal-element">
+                        <span class="team__label">
+                            <span class="team__label-line"></span>
+                            THE ENGINEERS
+                        </span>
+                        <h2 class="team__title">
+                            MEET THE<br><span class="team__title-accent">TEAM</span>
+                        </h2>
+                    </div>
+
+                    <div class="team__header-right reveal-element" style="--delay: 0.2s">
+                        <span class="team__number">03</span>
+                        <p class="team__intro">
+                            25+ passionate engineers united by a common goal:
+                            to push the boundaries of electric vehicle technology
+                            and dominate the e-BAJA competition.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="team__grid">
+                    <!-- Team Member 1 - Large -->
+                    <article class="team__card team__card--large reveal-element" style="--delay: 0.1s">
+                        <div class="team__card-image">
+                            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=600&q=80"
+                                alt="Arjun Sharma - Team Captain" loading="lazy">
+                            <div class="team__card-overlay"></div>
+                        </div>
+                        <div class="team__card-content">
+                            <span class="team__card-index">01</span>
+                            <h3 class="team__card-name">ARJUN SHARMA</h3>
+                            <span class="team__card-role">TEAM CAPTAIN</span>
+                            <p class="team__card-bio">Leading vehicle dynamics and chassis design</p>
+                        </div>
+                    </article>
+
+                    <!-- Team Member 2 - Medium -->
+                    <article class="team__card team__card--medium reveal-element" style="--delay: 0.15s">
+                        <div class="team__card-image">
+                            <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=600&q=80"
+                                alt="Priya Patel - Technical Lead" loading="lazy">
+                            <div class="team__card-overlay"></div>
+                        </div>
+                        <div class="team__card-content">
+                            <span class="team__card-index">02</span>
+                            <h3 class="team__card-name">PRIYA PATEL</h3>
+                            <span class="team__card-role">TECHNICAL LEAD</span>
+                        </div>
+                    </article>
+
+                    <!-- Team Member 3 - Small -->
+                    <article class="team__card team__card--small reveal-element" style="--delay: 0.2s">
+                        <div class="team__card-image">
+                            <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=600&q=80"
+                                alt="Rohan Gupta - Powertrain Engineer" loading="lazy">
+                            <div class="team__card-overlay"></div>
+                        </div>
+                        <div class="team__card-content">
+                            <span class="team__card-index">03</span>
+                            <h3 class="team__card-name">ROHAN GUPTA</h3>
+                            <span class="team__card-role">POWERTRAIN</span>
+                        </div>
+                    </article>
+
+                    <!-- Team Member 4 - Medium -->
+                    <article class="team__card team__card--medium reveal-element" style="--delay: 0.25s">
+                        <div class="team__card-image">
+                            <img src="https://images.unsplash.com/photo-1580489944761-15a19d654956?w=600&q=80"
+                                alt="Ananya Singh - Battery Systems" loading="lazy">
+                            <div class="team__card-overlay"></div>
+                        </div>
+                        <div class="team__card-content">
+                            <span class="team__card-index">04</span>
+                            <h3 class="team__card-name">ANANYA SINGH</h3>
+                            <span class="team__card-role">BATTERY SYSTEMS</span>
+                        </div>
+                    </article>
+
+                    <!-- Team Member 5 - Large -->
+                    <article class="team__card team__card--large reveal-element" style="--delay: 0.3s">
+                        <div class="team__card-image">
+                            <img src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?w=600&q=80"
+                                alt="Vikram Rao - Suspension Lead" loading="lazy">
+                            <div class="team__card-overlay"></div>
+                        </div>
+                        <div class="team__card-content">
+                            <span class="team__card-index">05</span>
+                            <h3 class="team__card-name">VIKRAM RAO</h3>
+                            <span class="team__card-role">SUSPENSION LEAD</span>
+                            <p class="team__card-bio">Expert in advanced suspension geometry and analysis</p>
+                        </div>
+                    </article>
+
+                    <!-- Team Member 6 - Small -->
+                    <article class="team__card team__card--small reveal-element" style="--delay: 0.35s">
+                        <div class="team__card-image">
+                            <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=600&q=80"
+                                alt="Kavya Mehta - Electronics" loading="lazy">
+                            <div class="team__card-overlay"></div>
+                        </div>
+                        <div class="team__card-content">
+                            <span class="team__card-index">06</span>
+                            <h3 class="team__card-name">KAVYA MEHTA</h3>
+                            <span class="team__card-role">ELECTRONICS</span>
+                        </div>
+                    </article>
+
+                    <!-- Team Member 7 - Medium -->
+                    <article class="team__card team__card--medium reveal-element" style="--delay: 0.4s">
+                        <div class="team__card-image">
+                            <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=600&q=80"
+                                alt="Aditya Kumar - Manufacturing" loading="lazy">
+                            <div class="team__card-overlay"></div>
+                        </div>
+                        <div class="team__card-content">
+                            <span class="team__card-index">07</span>
+                            <h3 class="team__card-name">ADITYA KUMAR</h3>
+                            <span class="team__card-role">MANUFACTURING</span>
+                        </div>
+                    </article>
+
+                    <!-- Team Member 8 - Small -->
+                    <article class="team__card team__card--small reveal-element" style="--delay: 0.45s">
+                        <div class="team__card-image">
+                            <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=600&q=80"
+                                alt="Neha Reddy - Marketing" loading="lazy">
+                            <div class="team__card-overlay"></div>
+                        </div>
+                        <div class="team__card-content">
+                            <span class="team__card-index">08</span>
+                            <h3 class="team__card-name">NEHA REDDY</h3>
+                            <span class="team__card-role">MARKETING</span>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="team__cta reveal-element" style="--delay: 0.5s">
+                    <a href="#" class="btn btn--outline">
+                        <span class="btn__text">VIEW ALL MEMBERS</span>
+                        <span class="btn__icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M5 12h14M12 5l7 7-7 7" />
+                            </svg>
+                        </span>
+                    </a>
+                </div>
+            </div>
+
+            <div class="team__bg-pattern" aria-hidden="true">
+                <svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="0.2">
+                    <polygon points="50,5 95,27.5 95,72.5 50,95 5,72.5 5,27.5" />
+                    <polygon points="50,20 80,35 80,65 50,80 20,65 20,35" />
+                    <polygon points="50,35 65,42.5 65,57.5 50,65 35,57.5 35,42.5" />
+                </svg>
+            </div>
+        </section>
+
+        <!-- Section 5: Achievements -->
+        <section class="achievements" id="achievements" aria-label="Our achievements">
+            <div class="achievements__container">
+                <div class="achievements__header">
+                    <div class="achievements__header-top reveal-element">
+                        <span class="achievements__label">
+                            <span class="achievements__label-line"></span>
+                            TRACK RECORD
+                        </span>
+                        <span class="achievements__number">04</span>
+                    </div>
+
+                    <h2 class="achievements__title reveal-element" style="--delay: 0.1s">
+                        MILESTONES &<br><span class="achievements__title-accent">VICTORIES</span>
+                    </h2>
+                </div>
+
+                <div class="achievements__stats reveal-element" style="--delay: 0.2s">
+                    <div class="achievements__stat">
+                        <span class="achievements__stat-number" data-count="12">0</span>
+                        <span class="achievements__stat-label">COMPETITIONS</span>
+                    </div>
+                    <div class="achievements__stat">
+                        <span class="achievements__stat-number" data-count="8">0</span>
+                        <span class="achievements__stat-label">PODIUM FINISHES</span>
+                    </div>
+                    <div class="achievements__stat">
+                        <span class="achievements__stat-number" data-count="3">0</span>
+                        <span class="achievements__stat-label">CHAMPIONSHIPS</span>
+                    </div>
+                    <div class="achievements__stat">
+                        <span class="achievements__stat-number" data-count="15">0</span>
+                        <span class="achievements__stat-label">AWARDS</span>
+                    </div>
+                </div>
+
+                <div class="achievements__timeline">
+                    <div class="achievements__timeline-line" aria-hidden="true"></div>
+
+                    <article class="achievements__item reveal-element" style="--delay: 0.1s">
+                        <div class="achievements__item-marker">
+                            <span class="achievements__item-year">2024</span>
+                        </div>
+                        <div class="achievements__item-card">
+                            <div class="achievements__item-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6M18 9h1.5a2.5 2.5 0 0 0 0-5H18" />
+                                    <path
+                                        d="M4 22h16M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22" />
+                                    <path d="M18 2H6v7a6 6 0 0 0 12 0V2Z" />
+                                </svg>
+                            </div>
+                            <div class="achievements__item-content">
+                                <h3 class="achievements__item-title">1ST PLACE - ENDURANCE</h3>
+                                <p class="achievements__item-desc">BAJA SAEINDIA 2024 - Dominated the 4-hour endurance
+                                    challenge with zero mechanical failures</p>
+                                <span class="achievements__item-location">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+                                        <circle cx="12" cy="10" r="3" />
+                                    </svg>
+                                    Pithampur, Indore
+                                </span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="achievements__item reveal-element" style="--delay: 0.2s">
+                        <div class="achievements__item-marker">
+                            <span class="achievements__item-year">2024</span>
+                        </div>
+                        <div class="achievements__item-card">
+                            <div class="achievements__item-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <polygon
+                                        points="12,2 15.09,8.26 22,9.27 17,14.14 18.18,21.02 12,17.77 5.82,21.02 7,14.14 2,9.27 8.91,8.26" />
+                                </svg>
+                            </div>
+                            <div class="achievements__item-content">
+                                <h3 class="achievements__item-title">BEST INNOVATION AWARD</h3>
+                                <p class="achievements__item-desc">Recognized for our regenerative braking system and
+                                    intelligent power management</p>
+                                <span class="achievements__item-location">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+                                        <circle cx="12" cy="10" r="3" />
+                                    </svg>
+                                    National Level
+                                </span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="achievements__item reveal-element" style="--delay: 0.3s">
+                        <div class="achievements__item-marker">
+                            <span class="achievements__item-year">2023</span>
+                        </div>
+                        <div class="achievements__item-card">
+                            <div class="achievements__item-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <circle cx="12" cy="8" r="6" />
+                                    <path d="M15.477 12.89L17 22l-5-3-5 3 1.523-9.11" />
+                                </svg>
+                            </div>
+                            <div class="achievements__item-content">
+                                <h3 class="achievements__item-title">2ND PLACE - OVERALL</h3>
+                                <p class="achievements__item-desc">E-BAJA SAEINDIA 2023 - Competed against 85 teams
+                                    nationwide</p>
+                                <span class="achievements__item-location">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+                                        <circle cx="12" cy="10" r="3" />
+                                    </svg>
+                                    Chennai
+                                </span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="achievements__item reveal-element" style="--delay: 0.4s">
+                        <div class="achievements__item-marker">
+                            <span class="achievements__item-year">2023</span>
+                        </div>
+                        <div class="achievements__item-card">
+                            <div class="achievements__item-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M12 15a3 3 0 1 0 0-6 3 3 0 0 0 0 6Z" />
+                                    <path
+                                        d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1Z" />
+                                </svg>
+                            </div>
+                            <div class="achievements__item-content">
+                                <h3 class="achievements__item-title">BEST DESIGN REPORT</h3>
+                                <p class="achievements__item-desc">Outstanding technical documentation and CAD design
+                                    presentation</p>
+                                <span class="achievements__item-location">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+                                        <circle cx="12" cy="10" r="3" />
+                                    </svg>
+                                    Virtual Event
+                                </span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="achievements__item reveal-element" style="--delay: 0.5s">
+                        <div class="achievements__item-marker">
+                            <span class="achievements__item-year">2022</span>
+                        </div>
+                        <div class="achievements__item-card">
+                            <div class="achievements__item-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="m3 11 18-5v12L3 14v-3z" />
+                                    <path d="M11.6 16.8a3 3 0 1 1-5.8-1.6" />
+                                </svg>
+                            </div>
+                            <div class="achievements__item-content">
+                                <h3 class="achievements__item-title">DEBUT VICTORY</h3>
+                                <p class="achievements__item-desc">First competition entry - Secured 3rd place in
+                                    acceleration test</p>
+                                <span class="achievements__item-location">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+                                        <circle cx="12" cy="10" r="3" />
+                                    </svg>
+                                    Bangalore
+                                </span>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+
+            <div class="achievements__racing-stripes" aria-hidden="true"></div>
+        </section>
+
+        <!-- Section 6: Sponsors -->
+        <section class="sponsors" id="sponsors" aria-label="Our sponsors">
+            <div class="sponsors__container">
+                <div class="sponsors__header">
+                    <span class="sponsors__label reveal-element">
+                        <span class="sponsors__label-line"></span>
+                        OUR PARTNERS
+                    </span>
+                    <h2 class="sponsors__title reveal-element" style="--delay: 0.1s">
+                        POWERED BY<br><span class="sponsors__title-accent">EXCELLENCE</span>
+                    </h2>
+                    <p class="sponsors__subtitle reveal-element" style="--delay: 0.2s">
+                        Industry leaders who believe in our vision and support our mission to revolutionize electric
+                        mobility.
+                    </p>
+                    <span class="sponsors__number reveal-element" style="--delay: 0.15s">05</span>
+                </div>
+
+                <div class="sponsors__grid">
+                    <div class="sponsors__tier sponsors__tier--platinum reveal-element" style="--delay: 0.3s">
+                        <h3 class="sponsors__tier-title">PLATINUM PARTNERS</h3>
+                        <div class="sponsors__tier-logos">
+                            <a href="#" class="sponsors__logo" aria-label="Platinum Sponsor 1">
+                                <svg viewBox="0 0 120 40" fill="currentColor">
+                                    <rect x="5" y="5" width="30" height="30" rx="4" />
+                                    <text x="45" y="28" font-family="Bebas Neue, sans-serif" font-size="20">POWER</text>
+                                </svg>
+                            </a>
+                            <a href="#" class="sponsors__logo" aria-label="Platinum Sponsor 2">
+                                <svg viewBox="0 0 120 40" fill="currentColor">
+                                    <polygon points="20,5 35,35 5,35" />
+                                    <text x="45" y="28" font-family="Bebas Neue, sans-serif" font-size="20">NEXUS</text>
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="sponsors__tier sponsors__tier--gold reveal-element" style="--delay: 0.4s">
+                        <h3 class="sponsors__tier-title">GOLD PARTNERS</h3>
+                        <div class="sponsors__tier-logos">
+                            <a href="#" class="sponsors__logo" aria-label="Gold Sponsor 1">
+                                <svg viewBox="0 0 120 40" fill="currentColor">
+                                    <circle cx="20" cy="20" r="15" />
+                                    <text x="45" y="26" font-family="Bebas Neue, sans-serif"
+                                        font-size="16">VELOCITY</text>
+                                </svg>
+                            </a>
+                            <a href="#" class="sponsors__logo" aria-label="Gold Sponsor 2">
+                                <svg viewBox="0 0 120 40" fill="currentColor">
+                                    <path d="M5 20 L20 5 L35 20 L20 35 Z" />
+                                    <text x="45" y="26" font-family="Bebas Neue, sans-serif" font-size="16">FORGE</text>
+                                </svg>
+                            </a>
+                            <a href="#" class="sponsors__logo" aria-label="Gold Sponsor 3">
+                                <svg viewBox="0 0 120 40" fill="currentColor">
+                                    <rect x="5" y="10" width="30" height="20" />
+                                    <text x="45" y="26" font-family="Bebas Neue, sans-serif" font-size="16">APEX</text>
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="sponsors__tier sponsors__tier--silver reveal-element" style="--delay: 0.5s">
+                        <h3 class="sponsors__tier-title">SILVER PARTNERS</h3>
+                        <div class="sponsors__tier-logos">
+                            <a href="#" class="sponsors__logo sponsors__logo--small" aria-label="Silver Sponsor 1">
+                                <svg viewBox="0 0 100 40" fill="currentColor">
+                                    <text x="10" y="28" font-family="Bebas Neue, sans-serif" font-size="14">STEEL
+                                        CO</text>
+                                </svg>
+                            </a>
+                            <a href="#" class="sponsors__logo sponsors__logo--small" aria-label="Silver Sponsor 2">
+                                <svg viewBox="0 0 100 40" fill="currentColor">
+                                    <text x="10" y="28" font-family="Bebas Neue, sans-serif" font-size="14">MOTIV</text>
+                                </svg>
+                            </a>
+                            <a href="#" class="sponsors__logo sponsors__logo--small" aria-label="Silver Sponsor 3">
+                                <svg viewBox="0 0 100 40" fill="currentColor">
+                                    <text x="10" y="28" font-family="Bebas Neue, sans-serif"
+                                        font-size="14">CIRCUIT</text>
+                                </svg>
+                            </a>
+                            <a href="#" class="sponsors__logo sponsors__logo--small" aria-label="Silver Sponsor 4">
+                                <svg viewBox="0 0 100 40" fill="currentColor">
+                                    <text x="10" y="28" font-family="Bebas Neue, sans-serif"
+                                        font-size="14">TORQUE</text>
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="sponsors__cta reveal-element" style="--delay: 0.6s">
+                    <h3 class="sponsors__cta-title">BECOME A PARTNER</h3>
+                    <p class="sponsors__cta-text">
+                        Join us in driving the future of sustainable racing technology.
+                        Partner with Team BH Racing and be part of our championship journey.
+                    </p>
+                    <a href="#contact" class="btn btn--dark">
+                        <span class="btn__text">GET IN TOUCH</span>
+                        <span class="btn__icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M5 12h14M12 5l7 7-7 7" />
+                            </svg>
+                        </span>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 7: Contact -->
+        <section class="contact" id="contact" aria-label="Contact us">
+            <div class="contact__container">
+                <div class="contact__info">
+                    <div class="contact__header reveal-element">
+                        <span class="contact__label">
+                            <span class="contact__label-line"></span>
+                            GET IN TOUCH
+                        </span>
+                        <span class="contact__number">06</span>
+                    </div>
+
+                    <h2 class="contact__title reveal-element" style="--delay: 0.1s">
+                        LET'S BUILD<br><span class="contact__title-accent">TOGETHER</span>
+                    </h2>
+
+                    <div class="contact__details">
+                        <a href="mailto:team@voltexracing.com" class="contact__detail reveal-element"
+                            style="--delay: 0.2s">
+                            <div class="contact__detail-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <rect x="2" y="4" width="20" height="16" rx="2" />
+                                    <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+                                </svg>
+                            </div>
+                            <div class="contact__detail-content">
+                                <span class="contact__detail-label">EMAIL</span>
+                                <span class="contact__detail-value">team@voltexracing.com</span>
+                            </div>
+                        </a>
+
+                        <a href="tel:+919876543210" class="contact__detail reveal-element" style="--delay: 0.25s">
+                            <div class="contact__detail-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path
+                                        d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+                                </svg>
+                            </div>
+                            <div class="contact__detail-content">
+                                <span class="contact__detail-label">PHONE</span>
+                                <span class="contact__detail-value">+91 98765 43210</span>
+                            </div>
+                        </a>
+
+                        <div class="contact__detail reveal-element" style="--delay: 0.3s">
+                            <div class="contact__detail-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+                                    <circle cx="12" cy="10" r="3" />
+                                </svg>
+                            </div>
+                            <div class="contact__detail-content">
+                                <span class="contact__detail-label">WORKSHOP</span>
+                                <span class="contact__detail-value">Mechanical Engineering Dept,<br>Innovation Hub,
+                                    Building 7</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="contact__social reveal-element" style="--delay: 0.35s">
+                        <span class="contact__social-label">FOLLOW US</span>
+                        <div class="contact__social-links">
+                            <a href="#" class="contact__social-link" aria-label="Instagram">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <rect x="2" y="2" width="20" height="20" rx="5" />
+                                    <circle cx="12" cy="12" r="4" />
+                                    <line x1="17.5" y1="6.5" x2="17.51" y2="6.5" />
+                                </svg>
+                            </a>
+                            <a href="#" class="contact__social-link" aria-label="LinkedIn">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <rect x="2" y="2" width="20" height="20" rx="2" />
+                                    <line x1="8" y1="11" x2="8" y2="16" />
+                                    <line x1="8" y1="8" x2="8" y2="8.01" />
+                                    <path d="M12 16v-5c0-1 1-2 2-2s2 1 2 2v5" />
+                                </svg>
+                            </a>
+                            <a href="#" class="contact__social-link" aria-label="YouTube">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <rect x="2" y="4" width="20" height="16" rx="4" />
+                                    <polygon points="10,8 16,12 10,16" />
+                                </svg>
+                            </a>
+                            <a href="#" class="contact__social-link" aria-label="Twitter">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <rect x="2" y="2" width="20" height="20" rx="2" />
+                                    <path d="M7 17L17 7M17 7H10M17 7V14" />
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="contact__form-wrapper">
+                    <form class="contact__form" id="contactForm" novalidate>
+                        <div class="contact__form-header reveal-element" style="--delay: 0.2s">
+                            <h3 class="contact__form-title">SEND A MESSAGE</h3>
+                            <p class="contact__form-subtitle">Interested in sponsoring or collaborating? Let's talk.</p>
+                        </div>
+
+                        <div class="contact__form-group reveal-element" style="--delay: 0.25s">
+                            <input type="text" id="name" name="name" class="contact__form-input" placeholder=" "
+                                required aria-label="Your name">
+                            <label for="name" class="contact__form-label">YOUR NAME</label>
+                            <span class="contact__form-line"></span>
+                        </div>
+
+                        <div class="contact__form-group reveal-element" style="--delay: 0.3s">
+                            <input type="email" id="email" name="email" class="contact__form-input" placeholder=" "
+                                required aria-label="Your email">
+                            <label for="email" class="contact__form-label">EMAIL ADDRESS</label>
+                            <span class="contact__form-line"></span>
+                        </div>
+
+                        <div class="contact__form-group reveal-element" style="--delay: 0.35s">
+                            <input type="text" id="company" name="company" class="contact__form-input" placeholder=" "
+                                aria-label="Company or organization">
+                            <label for="company" class="contact__form-label">COMPANY / ORGANIZATION</label>
+                            <span class="contact__form-line"></span>
+                        </div>
+
+                        <div class="contact__form-group reveal-element" style="--delay: 0.4s">
+                            <select id="interest" name="interest"
+                                class="contact__form-input contact__form-input--select" required
+                                aria-label="Your interest">
+                                <option value="" disabled selected></option>
+                                <option value="sponsorship">Sponsorship</option>
+                                <option value="technical">Technical Partnership</option>
+                                <option value="media">Media Inquiry</option>
+                                <option value="recruitment">Join the Team</option>
+                                <option value="other">Other</option>
+                            </select>
+                            <label for="interest" class="contact__form-label">I'M INTERESTED IN</label>
+                            <span class="contact__form-line"></span>
+                            <span class="contact__form-arrow">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M6 9l6 6 6-6" />
+                                </svg>
+                            </span>
+                        </div>
+
+                        <div class="contact__form-group reveal-element" style="--delay: 0.45s">
+                            <textarea id="message" name="message"
+                                class="contact__form-input contact__form-input--textarea" placeholder=" " rows="4"
+                                required aria-label="Your message"></textarea>
+                            <label for="message" class="contact__form-label">YOUR MESSAGE</label>
+                            <span class="contact__form-line"></span>
+                        </div>
+
+                        <button type="submit" class="contact__form-submit reveal-element" style="--delay: 0.5s">
+                            <span class="contact__form-submit-text">SEND MESSAGE</span>
+                            <span class="contact__form-submit-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z" />
+                                </svg>
+                            </span>
+                            <span class="contact__form-submit-loading">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path
+                                        d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83" />
+                                </svg>
+                            </span>
+                        </button>
+
+                        <div class="contact__form-success" id="formSuccess">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14" />
+                                <polyline points="22 4 12 14.01 9 11.01" />
+                            </svg>
+                            <span>Message sent successfully!</span>
+                        </div>
+                    </form>
+                </div>
+            </div>
+
+            <div class="contact__grid-accent" aria-hidden="true"></div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer" role="contentinfo">
+        <div class="footer__accent-line"></div>
+
+        <div class="footer__main">
+            <div class="footer__brand">
+                <a href="#home" class="footer__logo" aria-label="Team BH Racing Home">
+                    <svg class="footer__logo-icon" viewBox="0 0 64 64" fill="none" stroke="currentColor"
+                        stroke-width="1.5">
+                        <polygon points="32,4 4,60 32,44 60,60" />
+                    </svg>
+                    <span class="footer__logo-text">Team BH</span>
+                </a>
+            </div>
+
+            <nav class="footer__links" aria-label="Footer navigation">
+                <a href="#about" class="footer__link">About</a>
+                <a href="#vehicle" class="footer__link">Vehicle</a>
+                <a href="#team" class="footer__link">Team</a>
+                <a href="#achievements" class="footer__link">Achievements</a>
+                <a href="#sponsors" class="footer__link">Sponsors</a>
+                <a href="#contact" class="footer__link">Contact</a>
+            </nav>
+
+            <div class="footer__social">
+                <a href="#" class="footer__social-link" aria-label="Instagram">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <rect x="2" y="2" width="20" height="20" rx="5" />
+                        <circle cx="12" cy="12" r="4" />
+                    </svg>
+                </a>
+                <a href="#" class="footer__social-link" aria-label="LinkedIn">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <rect x="2" y="2" width="20" height="20" rx="2" />
+                        <path d="M8 11v5M8 8v.01M12 16v-5c0-1 1-2 2-2s2 1 2 2v5" />
+                    </svg>
+                </a>
+                <a href="#" class="footer__social-link" aria-label="YouTube">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <rect x="2" y="4" width="20" height="16" rx="4" />
+                        <polygon points="10,8 16,12 10,16" />
+                    </svg>
+                </a>
+            </div>
+        </div>
+
+        <div class="footer__bottom">
+            <p class="footer__copyright">© 2025 Team BH Racing · e-BAJA SAEINDIA</p>
+            <a href="mailto:team@teambhracing.com" class="footer__email">team@teambhracing.com</a>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="js/scroll-animations.js"></script>
+    <script src="js/main.js"></script>
+</body>
+
+</html>
